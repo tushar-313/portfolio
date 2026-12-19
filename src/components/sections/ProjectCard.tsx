@@ -13,11 +13,11 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
     <article className="grid min-w-0 gap-[14px]">
       <DashboardPreview project={project} />
       <div className="flex items-center justify-between gap-3">
-        <div className="grid gap-[3px]">
+        <div className="grid min-w-0 gap-[3px]">
           <h3 className="font-inter-semi text-[25px] leading-[31px] font-semibold tracking-[-0.7px]">{project.name}</h3>
           <p className="text-sm leading-[18px] text-muted">{project.description}</p>
-          <p className="font-plex text-[10px] leading-4 tracking-[0.7px] whitespace-pre-wrap text-accent">{project.tags}</p>
-          <div className="flex gap-[15px] pt-1">
+          <p className="font-plex text-xs leading-5 tracking-[0.4px] whitespace-pre-wrap text-accent [overflow-wrap:anywhere]">{project.tags}</p>
+          <div className="flex flex-wrap gap-x-[15px] gap-y-2 pt-1">
             <PendingLink
               href={project.github}
               label={`${project.name} GitHub`}

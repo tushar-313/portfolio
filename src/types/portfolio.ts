@@ -2,6 +2,7 @@ export interface Profile {
   name: string
   tagline: string
   description: string
+  about: string
   resume: string
   github: string
   linkedin: string
@@ -22,13 +23,17 @@ export interface Project {
   demo: string
 }
 
-export type ExperienceItem = readonly [role: string, organization: string]
+export interface ExperienceItem {
+  role: string
+  organization: string
+  dates: string
+  contributions: readonly string[]
+}
 
 export type DetailRow = readonly [term: string, definition: string]
 
 export interface DetailSectionData {
   title: string
-  label: string
   rows: readonly DetailRow[]
 }
 

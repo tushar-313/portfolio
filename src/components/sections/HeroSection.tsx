@@ -6,8 +6,8 @@ import { mono } from '@/lib/styles'
 
 export default function HeroSection() {
   return (
-    <section aria-labelledby="intro-heading" className="flex flex-col items-start justify-between gap-10 pt-12 pb-12 md:flex-row md:items-center lg:pt-[75px] lg:pb-[68px]">
-      <div className="grid min-w-0 justify-items-start gap-[23px]">
+    <section aria-labelledby="intro-heading" className="flex flex-col items-start justify-between gap-12 py-16 md:flex-row md:items-center md:py-20 lg:py-28">
+      <div className="grid min-w-0 justify-items-start gap-7">
         <p className={`${mono} flex items-center gap-[9px] text-accent`}>
           <Art name="dot" /> SOFTWARE ENGINEER / BUILDER
         </p>
@@ -15,14 +15,14 @@ export default function HeroSection() {
           <h1 id="intro-heading" className="font-inter-bold text-[clamp(46px,7.35vw,94px)] leading-[0.9681] font-bold tracking-[-0.07234em]">
             {profile.name}
           </h1>
-          <p className="max-w-[670px] font-lora text-[clamp(32px,4.4vw,52px)] leading-[1.1731] tracking-[-0.04135em] text-accent italic">
-            Building reliable software and scalable backend systems.
+          <p className="mt-3 max-w-[670px] font-lora text-[clamp(28px,3.6vw,44px)] leading-[1.2] tracking-[-0.03em] text-accent italic">
+            {profile.tagline}
           </p>
         </div>
         <p className="max-w-[510px] text-[18px] leading-7 text-muted">
-          Software engineering student focused on backend development, full-stack engineering and developer tools.
+          {profile.description}
         </p>
-        <div className="flex flex-wrap items-center gap-x-5">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
           <PendingLink
             href={profile.resume}
             label="View résumé"
