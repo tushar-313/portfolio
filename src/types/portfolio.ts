@@ -26,7 +26,7 @@ export interface Project {
 export interface ExperienceItem {
   role: string
   organization: string
-  dates: string
+  dates?: string
   contributions: readonly string[]
 }
 
@@ -37,7 +37,13 @@ export interface SkillGroup {
 
 export interface Achievement {
   title: string
-  description: string
+  highlight: string
+  detail?: string
+}
+
+export interface AchievementGroup {
+  label: string
+  items: readonly Achievement[]
 }
 
 export type AssetName =

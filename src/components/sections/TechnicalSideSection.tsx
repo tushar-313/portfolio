@@ -1,4 +1,5 @@
 import PendingLink from '@/components/ui/PendingLink'
+import Reveal from '@/components/ui/Reveal'
 import SectionHeading from '@/components/ui/SectionHeading'
 import SocialIcon from '@/components/ui/SocialIcon'
 import { technicalSide } from '@/data/portfolio'
@@ -6,8 +7,10 @@ import { technicalSide } from '@/data/portfolio'
 export default function TechnicalSideSection() {
   return (
     <section id="technical-side" aria-labelledby="technical-side-title" className="grid gap-8 border-t border-rule py-14 md:gap-10 md:py-20 lg:py-24">
-      <SectionHeading label="TECHNICAL INTERESTS" title="The Technical Side" id="technical-side-title" />
-      <div className="grid justify-items-start gap-5">
+      <Reveal>
+        <SectionHeading label="TECHNICAL INTERESTS" title="The Technical Side" id="technical-side-title" />
+      </Reveal>
+      <Reveal delay={80} className="grid justify-items-start gap-5">
         <p className="w-full max-w-[1100px] text-lg leading-8 text-muted md:text-[19px]">
           {technicalSide.description}
         </p>
@@ -24,7 +27,7 @@ export default function TechnicalSideSection() {
             </li>
           ))}
         </ul>
-      </div>
+      </Reveal>
     </section>
   )
 }

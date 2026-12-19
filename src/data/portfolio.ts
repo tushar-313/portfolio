@@ -1,4 +1,4 @@
-import type { Achievement, ExperienceItem, Profile, Project, SkillGroup } from '@/types/portfolio'
+import type { AchievementGroup, ExperienceItem, Profile, Project, SkillGroup } from '@/types/portfolio'
 
 export const profile: Profile = {
   name: 'Tushar Agarwal',
@@ -80,26 +80,34 @@ export const projects: readonly Project[] = [
 export const experience: readonly ExperienceItem[] = [
   {
     role: 'Open Source Lead',
-    organization: 'Elevate Club, IIIT Nagpur',
-    dates: '2026 – Present',
+    organization: 'Elevate Club',
     contributions: [
-      'Organized a Diwali open-source challenge that helped 15+ participants make their first GitHub pull request.',
-      'Conducted a hands-on Git and GitHub session covering version control, branching, commits, pull requests, and collaborative workflows.',
+      'Organised a Diwali open-source challenge that helped 15+ participants make their first GitHub pull request.',
+      'Conducted a hands-on Git and GitHub workshop.',
     ],
   },
   {
-    role: 'Web Development Lead',
-    organization: 'IOTICS Club, IIIT Nagpur',
-    dates: '2026 – Present',
-    contributions: ['Leading web development initiatives and contributing to the development and improvement of the club’s web projects.'],
+    role: 'Co-Lead, Website Team',
+    organization: 'E-Summit · IIIT Nagpur',
+    contributions: [
+      'Contributed to the development of the E-Summit website.',
+      "Built Startup Street, the event's points and transaction management platform.",
+    ],
   },
   {
     role: 'Open Source Contributor',
-    organization: 'GirlScript Summer of Code (GSSoC)',
-    dates: '2026',
+    organization: 'GSSoC · SWoC · Independent Projects',
     contributions: [
-      'Contributed to two open-source projects with 15+ merged pull requests.',
-      'Collaborated with maintainers to implement features, resolve issues, and improve project functionality.',
+      'Contributed 20+ merged pull requests across multiple open-source repositories.',
+      'Participated in structured open-source programs and contributed independently to community projects.',
+    ],
+  },
+  {
+    role: 'Student Representative Coordinator (SRC)',
+    organization: 'College Event Website Teams · IIIT Nagpur',
+    contributions: [
+      'Contributed to website development for TantraFiesta, Abhivyakti and other college events.',
+      'Worked across frontend, backend and other development tasks to deliver event websites.',
     ],
   },
 ]
@@ -112,13 +120,44 @@ export const skills: readonly SkillGroup[] = [
   { category: 'Tools & Infrastructure', items: ['Git', 'GitHub', 'Docker', 'Linux', 'Postman'] },
 ]
 
-export const achievements: readonly Achievement[] = [
-  { title: 'Hacktoberfest Hack Day Nagpur', description: 'Winner — organized by GDG Cloud Nagpur at IIM Nagpur.' },
-  { title: 'Innohacks 4.0', description: 'Best Use of Gen AI track winner — KIET, Ghaziabad.' },
-  { title: 'CodeRush 2.0', description: 'First runner-up — YCCE Nagpur.' },
-  { title: 'Insomnia · AXIS 2026', description: 'Top 10 in a 24-hour hackathon at VNIT Nagpur.' },
-  { title: 'LeetCode', description: 'Solved 800+ Data Structures and Algorithms problems.' },
-  { title: 'CodeChef', description: '2-star rating; maximum rating of 1464.' },
+export const achievementGroups: readonly AchievementGroup[] = [
+  {
+    label: 'COMPETITIONS & HACKATHONS',
+    items: [
+      {
+        title: 'Hacktoberfest Hack Day',
+        highlight: 'Winner',
+        detail: 'Organised by GDG Cloud Nagpur at IIM Nagpur.',
+      },
+      {
+        title: 'InnoHacks 4.0',
+        highlight: 'Winner',
+        detail: 'Best Use of Gen AI Track · KIET, Ghaziabad',
+      },
+      {
+        title: 'CodeRush 2.0',
+        highlight: 'First Runner-up',
+        detail: 'YCCE Nagpur.',
+      },
+    ],
+  },
+  {
+    label: 'ACADEMIC & TECHNICAL',
+    items: [
+      {
+        title: 'Academic Excellence',
+        highlight: '10.0 SGPA · Semesters 1 & 2',
+      },
+      {
+        title: 'LeetCode',
+        highlight: '800+ Data Structures and Algorithms problems solved',
+      },
+      {
+        title: 'CodeChef',
+        highlight: '2-star rating · Max rating: 1464',
+      },
+    ],
+  },
 ]
 
 export const education = [

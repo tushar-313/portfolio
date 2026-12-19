@@ -1,4 +1,5 @@
 import EngineeringOrbit from '@/components/sections/EngineeringOrbit'
+import Reveal from '@/components/ui/Reveal'
 import SectionHeading from '@/components/ui/SectionHeading'
 import { skills } from '@/data/portfolio'
 
@@ -9,7 +10,7 @@ export default function SkillsSection() {
       aria-labelledby="skills-title"
       className="grid gap-10 border-t border-rule py-10 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] md:items-center md:gap-8 md:py-14 lg:grid-cols-[minmax(0,53fr)_minmax(0,47fr)] lg:gap-12 lg:py-16 xl:gap-16"
     >
-      <div className="grid gap-6 md:gap-7">
+      <Reveal className="grid gap-6 md:gap-7">
         <SectionHeading label="TECHNICAL SKILLS" title="Tools of the trade." id="skills-title" />
         <dl className="divide-y divide-rule">
           {skills.map(({ category, items }, index) => (
@@ -28,8 +29,10 @@ export default function SkillsSection() {
             </div>
           ))}
         </dl>
-      </div>
-      <EngineeringOrbit />
+      </Reveal>
+      <Reveal delay={100}>
+        <EngineeringOrbit />
+      </Reveal>
     </section>
   )
 }
