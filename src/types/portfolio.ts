@@ -30,11 +30,14 @@ export interface ExperienceItem {
   contributions: readonly string[]
 }
 
-export type DetailRow = readonly [term: string, definition: string]
+export interface SkillGroup {
+  category: string
+  items: readonly string[]
+}
 
-export interface DetailSectionData {
+export interface Achievement {
   title: string
-  rows: readonly DetailRow[]
+  description: string
 }
 
 export type AssetName =

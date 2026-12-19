@@ -1,16 +1,26 @@
-import type { DetailSectionData, ExperienceItem, Profile, Project } from '@/types/portfolio'
+import type { Achievement, ExperienceItem, Profile, Project, SkillGroup } from '@/types/portfolio'
 
 export const profile: Profile = {
   name: 'Tushar Agarwal',
-  tagline: 'Building reliable software and scalable backend systems.',
+  tagline: 'Software, thoughtfully built.',
   description: 'Computer Science student at IIIT Nagpur building full-stack applications and contributing to open source.',
 
-  about: 'I’m studying Computer Science and Engineering at IIIT Nagpur. My work spans full-stack applications, local-first event software, and open-source contributions. Alongside building projects, I lead open-source activities at Elevate Club and web development initiatives at IOTICS Club.',
+  about: "I get bored pretty easily when I have nothing to do. I enjoy solving puzzles, playing around with a Rubik's Cube, and spending time at the table tennis table. I also love hanging out with friends. Basically, I like keeping myself busy, trying little challenges, and having a good time.",
   resume: '/documents/myresume.pdf',
   github: 'https://github.com/tushar-313',
   linkedin: 'https://www.linkedin.com/in/tushar-agarwal-205b01374/',
   email: 'tusharr9012@gmail.com',
 }
+
+export const technicalSide = {
+  description: "I spend a good amount of time solving DSA problems and practising competitive programming. Apart from that, I enjoy working on backend and full-stack projects, understanding how things work behind the scenes, and trying out new ideas. I'm also interested in generative AI and agentic systems and enjoy exploring what I can build with them. There's always something new to learn, and I rarely run out of things I want to try.",
+  profiles: [
+    { platform: 'github', label: 'GitHub', href: profile.github },
+    { platform: 'leetcode', label: 'LeetCode', href: 'https://leetcode.com/u/tushar_313/' },
+    { platform: 'codechef', label: 'CodeChef', href: 'https://www.codechef.com/users/tushar_a11' },
+    { platform: 'codeforces', label: 'Codeforces', href: 'https://codeforces.com/profile/agrwl31' },
+  ],
+} as const
 
 export const projects: readonly Project[] = [
   {
@@ -94,33 +104,39 @@ export const experience: readonly ExperienceItem[] = [
   },
 ]
 
-export const detailSections: readonly DetailSectionData[] = [
-  {
-    title: 'Technical skills',
-    rows: [
-      ['Languages', 'C, C++, Python, JavaScript, SQL'],
-      ['Frontend', 'HTML, CSS, React, Tailwind CSS'],
-      ['Backend', 'Node.js, Express.js, REST APIs, JWT, Socket.IO'],
-      ['Databases', 'MongoDB, PostgreSQL'],
-      ['Tools', 'Git, GitHub, Postman, Docker'],
-    ],
-  },
-  {
-    title: 'Achievements',
-    rows: [
-      ['Hacktoberfest Hack Day Nagpur', 'Winner — organized by GDG Cloud Nagpur at IIM Nagpur.'],
-      ['Innohacks 4.0', 'Best Use of Gen AI track winner — KIET, Ghaziabad.'],
-      ['CodeRush 2.0', 'First runner-up — YCCE Nagpur.'],
-      ['Insomnia · AXIS 2026', 'Top 10 in a 24-hour hackathon at VNIT Nagpur.'],
-      ['LeetCode', 'Solved 800+ Data Structures and Algorithms problems.'],
-      ['CodeChef', '2-star rating; maximum rating of 1464.'],
-    ],
-  },
-  {
-    title: 'Education',
-    rows: [
-      ['IIIT Nagpur', 'B.Tech in Computer Science and Engineering · 2025 – Present · CGPA: 10.0/10'],
-      ['Bishop Johnson School and College', 'Prayagraj · Class XII (ISC): 95%'],
-    ],
-  },
+export const skills: readonly SkillGroup[] = [
+  { category: 'Languages', items: ['C', 'C++', 'Python', 'JavaScript', 'SQL'] },
+  { category: 'Frontend', items: ['HTML', 'CSS', 'React', 'Tailwind CSS'] },
+  { category: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'Socket.IO'] },
+  { category: 'Databases', items: ['MongoDB', 'PostgreSQL'] },
+  { category: 'Tools', items: ['Git', 'GitHub', 'Postman', 'Docker'] },
 ]
+
+export const achievements: readonly Achievement[] = [
+  { title: 'Hacktoberfest Hack Day Nagpur', description: 'Winner — organized by GDG Cloud Nagpur at IIM Nagpur.' },
+  { title: 'Innohacks 4.0', description: 'Best Use of Gen AI track winner — KIET, Ghaziabad.' },
+  { title: 'CodeRush 2.0', description: 'First runner-up — YCCE Nagpur.' },
+  { title: 'Insomnia · AXIS 2026', description: 'Top 10 in a 24-hour hackathon at VNIT Nagpur.' },
+  { title: 'LeetCode', description: 'Solved 800+ Data Structures and Algorithms problems.' },
+  { title: 'CodeChef', description: '2-star rating; maximum rating of 1464.' },
+]
+
+export const education = [
+  {
+    institution: 'IIIT Nagpur',
+    qualification: 'B.Tech in Computer Science and Engineering',
+    location: 'Nagpur, India',
+    period: '2025 – Present',
+    level: 'UNDERGRADUATE',
+    result: '9.97',
+    resultLabel: 'CGPA',
+  },
+  {
+    institution: 'Bishop Johnson School and College',
+    qualification: 'Class XII · ISC',
+    location: 'Prayagraj, India',
+    level: 'HIGHER SECONDARY',
+    result: '95%',
+    resultLabel: 'CLASS XII',
+  },
+] as const

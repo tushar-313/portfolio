@@ -1,6 +1,8 @@
+import PortraitSwitcher from '@/components/ui/PortraitSwitcher'
+import { portraits } from '@/data/portraits'
 import Art from '@/components/ui/Art'
 import PendingLink from '@/components/ui/PendingLink'
-import SocialLinks from '@/components/ui/SocialLinks'
+import SocialIcon from '@/components/ui/SocialIcon'
 import { profile } from '@/data/portfolio'
 import { mono } from '@/lib/styles'
 
@@ -30,18 +32,27 @@ export default function HeroSection() {
           >
             View résumé <Art name="resumeArrow" />
           </PendingLink>
-          <SocialLinks className="gap-5" />
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View my LinkedIn profile"
+            title="LinkedIn"
+            className="inline-flex size-11 items-center justify-center rounded-sm text-muted transition-colors duration-150 hover:text-accent focus-visible:text-accent"
+          >
+            <SocialIcon name="linkedin" />
+          </a>
+          <a
+            href={`mailto:${profile.email}`}
+            aria-label={`Email ${profile.email}`}
+            title={profile.email}
+            className="inline-flex size-11 items-center justify-center rounded-sm text-muted transition-colors duration-150 hover:text-accent focus-visible:text-accent"
+          >
+            <SocialIcon name="gmail" />
+          </a>
         </div>
       </div>
-      <figure className="grid shrink-0 justify-items-center gap-[9px] self-center lg:pr-[29px]">
-        <div className="relative grid h-[224px] w-[212px] place-items-center border border-rule bg-paper">
-          <div className="absolute inset-[7px] bg-rule/25" />
-          <div className="relative">
-            <Art name="portrait" />
-          </div>
-        </div>
-        <figcaption className="font-lora text-[23px] leading-[26px] text-accent italic">portrait goes here</figcaption>
-      </figure>
+      <PortraitSwitcher portraits={portraits} className="self-center" />
     </section>
   )
 }

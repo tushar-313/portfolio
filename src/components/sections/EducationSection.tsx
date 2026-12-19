@@ -1,0 +1,33 @@
+import SectionHeading from '@/components/ui/SectionHeading'
+import { education } from '@/data/portfolio'
+
+export default function EducationSection() {
+  return (
+    <section aria-labelledby="education-title" className="grid gap-8 border-t border-rule py-14 md:gap-10 md:py-20 lg:py-24">
+      <SectionHeading label="EDUCATION" title="The foundation." id="education-title" />
+      <div className="grid gap-5 lg:grid-cols-2">
+        {education.map((entry) => (
+          <article key={entry.institution} className="flex min-w-0 flex-col border border-rule p-6 font-inter md:p-8">
+            <div className="flex flex-wrap items-center justify-between gap-3 text-sm leading-6 text-muted">
+              <p>{entry.level}</p>
+              {'period' in entry && <p>{entry.period}</p>}
+            </div>
+            <h3 className="mt-7 max-w-[400px] font-inter-semi text-2xl leading-8 font-semibold tracking-[-0.5px]">
+              {entry.institution}
+            </h3>
+            <p className="mt-3 max-w-[360px] text-base leading-7 text-muted">{entry.qualification}</p>
+            <div className="mt-auto pt-8">
+              <div className="flex flex-wrap items-end justify-between gap-5 border-t border-rule pt-5">
+                <p className="text-sm leading-6 text-muted">{entry.location}</p>
+                <dl className="flex flex-wrap items-baseline gap-2 text-sm leading-6 text-muted">
+                  <dt>{entry.resultLabel}</dt>
+                  <dd>{entry.result}</dd>
+                </dl>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}

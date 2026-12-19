@@ -1,17 +1,16 @@
 import Art from '@/components/ui/Art'
 import SectionHeading from '@/components/ui/SectionHeading'
 import { profile } from '@/data/portfolio'
-import { split } from '@/lib/styles'
 
 export default function AboutSection() {
   return (
-    <section id="about" aria-labelledby="about-title" className={`${split} border-t border-rule py-14 md:py-20 lg:py-24`}>
-      <SectionHeading title="A little about me" id="about-title">
+    <section id="about" aria-labelledby="about-title" className="grid gap-8 border-t border-rule py-14 md:grid-cols-[minmax(0,1fr)_45.335%] md:gap-12 md:py-20 lg:gap-16 lg:py-24">
+      <SectionHeading label="PERSONAL" title="Beyond the build." id="about-title">
         <p className="flex items-center gap-[7px] pt-[3px] font-lora text-[23px] leading-[26px] text-accent italic">
           <Art name="terminal" /> curious by default
         </p>
       </SectionHeading>
-      <p className="text-[19px] leading-[30px] text-muted">
+      <p className="max-w-[720px] text-[19px] leading-[30px] text-muted">
         {profile.about}
       </p>
     </section>
