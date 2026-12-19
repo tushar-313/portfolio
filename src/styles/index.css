@@ -86,3 +86,36 @@
     }
   }
 }
+
+@keyframes orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-float {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-4px);
+  }
+}
+
+.orbit-spin-slow {
+  transform-origin: 230px 230px;
+  animation: orbit-spin 56s linear infinite;
+}
+
+.orbit-spin-reverse {
+  transform-origin: 230px 230px;
+  animation: orbit-spin 84s linear infinite reverse;
+}
+
+.orbit-tile-float {
+  animation: orbit-float 6s ease-in-out infinite;
+}

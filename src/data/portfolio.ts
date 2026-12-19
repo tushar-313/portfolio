@@ -105,11 +105,11 @@ export const experience: readonly ExperienceItem[] = [
 ]
 
 export const skills: readonly SkillGroup[] = [
-  { category: 'Languages', items: ['C', 'C++', 'Python', 'JavaScript', 'SQL'] },
-  { category: 'Frontend', items: ['HTML', 'CSS', 'React', 'Tailwind CSS'] },
-  { category: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'Socket.IO'] },
-  { category: 'Databases', items: ['MongoDB', 'PostgreSQL'] },
-  { category: 'Tools', items: ['Git', 'GitHub', 'Postman', 'Docker'] },
+  { category: 'Languages', items: ['C', 'C++', 'Python', 'JavaScript', 'TypeScript', 'SQL'] },
+  { category: 'Frontend Development', items: ['HTML', 'CSS', 'React', 'Next.js', 'Tailwind CSS'] },
+  { category: 'Backend Development', items: ['Node.js', 'Express.js', 'REST APIs', 'Socket.IO'] },
+  { category: 'Databases & ORM', items: ['PostgreSQL', 'MongoDB', 'Prisma'] },
+  { category: 'Tools & Infrastructure', items: ['Git', 'GitHub', 'Docker', 'Linux', 'Postman'] },
 ]
 
 export const achievements: readonly Achievement[] = [

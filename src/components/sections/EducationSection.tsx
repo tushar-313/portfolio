@@ -7,7 +7,10 @@ export default function EducationSection() {
       <SectionHeading label="EDUCATION" title="The foundation." id="education-title" />
       <div className="grid gap-5 lg:grid-cols-2">
         {education.map((entry) => (
-          <article key={entry.institution} className="flex min-w-0 flex-col border border-rule p-6 font-inter md:p-8">
+          <article
+            key={entry.institution}
+            className="flex min-w-0 flex-col rounded-xl border border-rule p-6 font-inter transition-[transform,border-color] duration-200 ease-out hover:-translate-y-0.5 hover:border-muted/50 focus-within:border-muted/50 md:p-8"
+          >
             <div className="flex flex-wrap items-center justify-between gap-3 text-sm leading-6 text-muted">
               <p>{entry.level}</p>
               {'period' in entry && <p>{entry.period}</p>}

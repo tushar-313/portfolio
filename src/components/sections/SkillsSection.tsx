@@ -1,18 +1,35 @@
+import EngineeringOrbit from '@/components/sections/EngineeringOrbit'
 import SectionHeading from '@/components/ui/SectionHeading'
 import { skills } from '@/data/portfolio'
 
 export default function SkillsSection() {
   return (
-    <section id="skills" aria-labelledby="skills-title" className="grid gap-8 border-t border-rule py-14 md:gap-10 md:py-20 lg:py-24">
-      <SectionHeading label="TECHNICAL SKILLS" title="Tools of the trade." id="skills-title" />
-      <dl className="divide-y divide-rule">
-        {skills.map(({ category, items }) => (
-          <div key={category} className="grid gap-2 py-5 first:pt-0 last:pb-0">
-            <dt className="font-inter-semi text-lg leading-7 font-semibold">{category}</dt>
-            <dd className="max-w-[720px] text-base leading-7 text-muted">{items.join(', ')}</dd>
-          </div>
-        ))}
-      </dl>
+    <section
+      id="skills"
+      aria-labelledby="skills-title"
+      className="grid gap-10 border-t border-rule py-10 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] md:items-center md:gap-8 md:py-14 lg:grid-cols-[minmax(0,53fr)_minmax(0,47fr)] lg:gap-12 lg:py-16 xl:gap-16"
+    >
+      <div className="grid gap-6 md:gap-7">
+        <SectionHeading label="TECHNICAL SKILLS" title="Tools of the trade." id="skills-title" />
+        <dl className="divide-y divide-rule">
+          {skills.map(({ category, items }, index) => (
+            <div key={category} className="grid grid-cols-[44px_minmax(0,1fr)] items-center gap-4 py-3.5 first:pt-0 last:pb-0 sm:grid-cols-[52px_minmax(0,1fr)] sm:gap-5">
+              <span aria-hidden="true" className="font-plex text-[24px] leading-none font-medium tracking-[-0.02em] text-accent sm:text-[28px]">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div className="grid gap-1 border-l border-rule pl-4 sm:pl-5">
+                <dt className="font-inter-semi text-[17px] leading-6 font-semibold text-ink sm:text-[18px]">
+                  {category}
+                </dt>
+                <dd className="text-[15px] leading-6 text-muted">
+                  {items.join(', ')}
+                </dd>
+              </div>
+            </div>
+          ))}
+        </dl>
+      </div>
+      <EngineeringOrbit />
     </section>
   )
 }
