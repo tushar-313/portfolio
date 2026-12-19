@@ -1,12 +1,14 @@
 import type { DetailSectionData, ExperienceItem, Profile, Project } from '@/types/portfolio'
 
 export const profile: Profile = {
-  name: '[Your Name]',
-  // Add your real destinations here to enable the portfolio links.
-  resume: '',
-  github: '',
-  linkedin: '',
-  email: '',
+  name: 'Tushar Agarwal',
+  tagline: 'Building reliable software and scalable backend systems.',
+  description: 'Software engineering student focused on backend development, full-stack engineering and developer tools.',
+
+  resume: '/documents/myresume.pdf',
+  github: 'https://github.com/tushar-313',
+  linkedin: 'https://www.linkedin.com/in/tushar-agarwal-205b01374/',
+  email: 'tusharr9012@gmail.com',
 }
 
 export const projects: readonly Project[] = [

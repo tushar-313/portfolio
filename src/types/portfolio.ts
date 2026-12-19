@@ -1,5 +1,7 @@
 export interface Profile {
   name: string
+  tagline: string
+  description: string
   resume: string
   github: string
   linkedin: string

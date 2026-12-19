@@ -9,7 +9,13 @@ interface PendingLinkProps {
 
 export default function PendingLink({ href, label, children, className }: PendingLinkProps) {
   return href ? (
-    <a href={href} className={className} aria-label={label}>
+    <a
+  href={href}
+  target="_blank"
+  rel="noopener noreferrer"
+  className={className}
+  aria-label={label}
+>
       {children ?? label}
     </a>
   ) : (
