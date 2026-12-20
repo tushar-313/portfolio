@@ -1,0 +1,89 @@
+# Tushar Agarwal
+
+> Computer Science student at IIIT Nagpur building products, solving problems, and contributing to open source.
+
+## About
+
+- **Name:** Tushar Agarwal
+- **Role / Identity:** Software Engineer / Builder
+- **Education:** B.Tech in Computer Science and Engineering, IIIT Nagpur (2025 – Present, CGPA: 9.97); Class XII (ISC), Bishop Johnson School and College, Prayagraj (95%).
+- **Summary:** Computer Science student at IIIT Nagpur building products, solving problems, and contributing to open source.
+
+## Technical Interests
+
+- Data Structures and Algorithms (DSA) and competitive programming.
+- Backend development and full-stack applications, focusing on how systems work behind the scenes.
+- Open-source software development and community contribution.
+- Exploring generative AI and agentic systems.
+
+## Projects
+
+### ThreadCounty (Completed)
+- **Category:** Textile Analysis
+- **Description:** Full-stack textile analysis platform with fabric image uploads, thread density analysis, AI insights, and downloadable reports. Includes OCR-based care-label reading, voice search, authentication, and PWA support.
+- **Tech Stack:** React, Next.js, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Supabase.
+- **Live Demo:** [ThreadCounty Demo](https://thread-county-frontend.vercel.app/)
+
+### Last Man Standing 4.0 (Completed)
+- **Category:** Local-First Event Software
+- **Description:** Independently built and deployed a local-first game platform used by 20 teams and 80 participants across two live rounds at TantraFiesta '26. Features no-repeat questions, 30-second timers, 22 power cards, CSV validation, and backup and restore.
+- **Tech Stack:** React, TypeScript, Vite, Tailwind CSS, IndexedDB.
+- **Live Demo:** [Last Man Standing 4.0 Demo](https://lms-4-0-one.vercel.app/)
+
+### Startup Street (Completed)
+- **Category:** Event Economy
+- **Description:** Event economy and transaction platform built for E-Summit at IIIT Nagpur. Features Google OAuth authentication, participant wallets, a double-entry ledger, event controls, QR-based transactions, and a testing framework.
+- **Focus:** Real-time systems and transactions.
+
+## Experience
+
+- **Open Source Lead — Elevate Club**
+  - Organised a Diwali open-source challenge that helped 15+ participants make their first GitHub pull request.
+  - Conducted a hands-on Git and GitHub workshop.
+- **Co-Lead, Website Team — E-Summit · IIIT Nagpur**
+  - Contributed to the development of the E-Summit website.
+  - Individually built Startup Street, the event's points and transaction management platform.
+- **Open Source Contributor — GSSoC · SWoC · Independent Projects**
+  - Contributed 20+ merged pull requests across multiple open-source repositories.
+  - Participated in structured open-source programs and contributed independently to community projects.
+- **Student Representative Coordinator (SRC) — College Event Website Teams · IIIT Nagpur**
+  - Contributed to website development for TantraFiesta, Abhivyakti, and other college events.
+  - Worked across frontend, backend, and other development tasks to deliver event websites.
+
+## Achievements
+
+### Competitions & Hackathons
+- **Hacktoberfest Hack Day** — Winner (organised by GDG Cloud Nagpur at IIM Nagpur).
+- **InnoHacks 4.0** — Winner, Best Use of Gen AI Track (KIET, Ghaziabad).
+- **CodeRush 2.0** — First Runner-up (YCCE Nagpur).
+
+### Academic & Technical
+- **Academic Excellence** — 10.0 SGPA in both Semesters 1 and 2.
+- **LeetCode** — 800+ Data Structures and Algorithms problems solved.
+- **CodeChef** — 2-star rating; maximum rating of 1464.
+
+## Technical Skills
+
+- **Languages:** C, C++, Python, JavaScript, TypeScript, SQL
+- **Frontend Development:** HTML, CSS, React, Next.js, Tailwind CSS
+- **Backend Development:** Node.js, Express.js, REST APIs, Socket.IO
+- **Databases & ORM:** PostgreSQL, MongoDB, Prisma
+- **Tools & Infrastructure:** Git, GitHub, Docker, Linux, Postman
+
+## Important Links
+
+- [Selected Work](/#work)
+- [Experience](/#experience)
+- [Technical Skills](/#skills)
+- [Achievements](/#achievements)
+- [Education](/#education)
+- [Contact](/#contact)
+- [Résumé (PDF)](/documents/myresume.pdf)
+- [GitHub](https://github.com/tushar-313)
+- [LinkedIn](https://www.linkedin.com/in/tushar-agarwal-205b01374/)
+- [LeetCode](https://leetcode.com/u/tushar_313/)
+- [CodeChef](https://www.codechef.com/users/tushar_a11)
+- [Codeforces](https://codeforces.com/profile/agrwl31)
+- [Email](mailto:tusharr9012@gmail.com)
+- [ThreadCounty Live Demo](https://thread-county-frontend.vercel.app/)
+- [Last Man Standing 4.0 Live Demo](https://lms-4-0-one.vercel.app/)
