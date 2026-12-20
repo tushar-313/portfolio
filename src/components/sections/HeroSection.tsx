@@ -11,7 +11,7 @@ const delay = (ms: number) => ({ '--delay': `${ms}ms` }) as CSSProperties
 
 export default function HeroSection() {
   return (
-    <section aria-labelledby="intro-heading" className="flex flex-col items-start justify-between gap-12 py-16 md:flex-row md:items-center md:py-20 lg:py-28">
+    <section aria-labelledby="intro-heading" className="flex flex-col items-start justify-between gap-8 py-12 md:flex-row md:items-center md:gap-12 md:py-20 lg:py-28">
       <div className="grid min-w-0 justify-items-start gap-7">
         <p className={`${mono} hero-enter flex items-center gap-[9px] text-accent`} style={delay(0)}>
           <Art name="dot" /> SOFTWARE ENGINEER & BUILDER
@@ -58,7 +58,7 @@ export default function HeroSection() {
           </a>
         </div>
       </div>
-      <div className="hero-portrait-enter self-center lg:mr-8" style={delay(100)}>
+      <div className="hero-portrait-enter w-[min(260px,100%)] shrink-0 self-center md:w-auto lg:mr-8" style={delay(100)}>
         <PortraitSwitcher portraits={portraits} />
       </div>
     </section>

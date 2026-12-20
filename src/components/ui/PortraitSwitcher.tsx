@@ -58,7 +58,7 @@ export default function PortraitSwitcher({ portraits, className = '' }: Portrait
   const selected = hovered || focused || toggled ? 1 : 0
 
   return (
-    <figure className={`w-[min(280px,100%)] shrink-0 md:w-[250px] lg:w-[328px] ${className}`}>
+    <figure className={`w-full shrink-0 md:w-[250px] lg:w-[328px] ${className}`}>
       <button
         type="button"
         aria-label="Show alternate portrait"
