@@ -49,7 +49,7 @@ export default function PortraitSwitcher({ portraits, className = '' }: Portrait
   const selected = hovered || focused || toggled ? 1 : 0
 
   return (
-    <figure className={`w-[min(280px,100%)] shrink-0 md:w-[250px] lg:w-[300px] ${className}`}>
+    <figure className={`w-[min(280px,100%)] shrink-0 md:w-[250px] lg:w-[328px] ${className}`}>
       <button
         type="button"
         aria-label="Show alternate portrait"
@@ -68,7 +68,7 @@ export default function PortraitSwitcher({ portraits, className = '' }: Portrait
       >
         <span aria-hidden="true" className="pointer-events-none absolute top-1/2 left-1/2 size-[78%] -translate-x-1/2 -translate-y-1/2 rotate-[37deg] rounded-[48px] border border-rule" />
         <svg aria-hidden="true" focusable="false" viewBox="0 0 100 100" fill="none" className="pointer-events-none absolute top-1/2 left-1/2 size-[72%] -translate-x-1/2 -translate-y-1/2 rotate-[37deg] text-accent/65">
-          <path d="M1 27V19A18 18 0 0 1 19 1H27 M73 1H81A18 18 0 0 1 99 19V27 M99 73V81A18 18 0 0 1 81 99H73 M27 99H19A18 18 0 0 1 1 81V73" stroke="currentColor" strokeWidth="1" vectorEffect="non-scaling-stroke" strokeLinecap="round" />
+          <path pathLength="100" d="M1 27V19A18 18 0 0 1 19 1H27 M73 1H81A18 18 0 0 1 99 19V27 M99 73V81A18 18 0 0 1 81 99H73 M27 99H19A18 18 0 0 1 1 81V73" stroke="currentColor" strokeWidth="1" vectorEffect="non-scaling-stroke" strokeLinecap="round" className="portrait-accent-draw" />
         </svg>
         <span className="absolute top-1/2 left-1/2 size-[66%] -translate-x-1/2 -translate-y-1/2 rotate-[37deg] overflow-hidden rounded-[36px] border border-rule bg-[#f8f7f2]">
           <span className="absolute top-1/2 left-1/2 size-[142%] -translate-x-1/2 -translate-y-1/2 -rotate-[37deg]">

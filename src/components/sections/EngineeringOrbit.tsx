@@ -38,33 +38,33 @@ export default function EngineeringOrbit() {
             className="fill-accent/[0.065]"
           />
 
-          {/* Outer counter-rotating dashed orbital ring */}
-          <g className="orbit-spin-reverse">
-            <circle
-              cx="230"
-              cy="230"
-              r="166"
-              stroke="currentColor"
-              strokeWidth="1"
-              strokeDasharray="4 6"
-              className="text-accent/35"
-            />
-          </g>
+          {/* Outer stationary dashed orbital ring */}
+          <circle
+            cx="230"
+            cy="230"
+            r="166"
+            stroke="currentColor"
+            strokeWidth="1"
+            strokeDasharray="4 6"
+            className="text-accent/35"
+          />
 
-          {/* Inner slowly rotating dashed ring with terracotta dots */}
-          <g className="orbit-spin-slow">
-            <circle
-              cx="230"
-              cy="230"
-              r="102"
-              stroke="currentColor"
-              strokeWidth="1"
-              strokeDasharray="3 5"
-              className="text-accent/45"
-            />
-            <circle cx="158" cy="158" r="4.2" className="fill-accent" />
-            <circle cx="332" cy="230" r="3" className="fill-accent" />
-            <circle cx="272" cy="323" r="4" className="fill-accent" />
+          {/* Inner stationary dashed ring with static anchor dots */}
+          <circle
+            cx="230"
+            cy="230"
+            r="102"
+            stroke="currentColor"
+            strokeWidth="1"
+            strokeDasharray="3 5"
+            className="text-accent/45"
+          />
+          <circle cx="158" cy="158" r="3.5" className="fill-accent/65" />
+          <circle cx="272" cy="323" r="3.5" className="fill-accent/65" />
+
+          {/* Single decorative dot traveling smoothly along the inner orbital path */}
+          <g className="orbit-dot-travel">
+            <circle cx="332" cy="230" r="4.2" className="fill-accent" />
           </g>
 
           {/* Subtle outer curved accent arcs */}
@@ -123,11 +123,10 @@ export default function EngineeringOrbit() {
           {orbitNodes.map((node) => (
             <li
               key={node.id}
-              className={`absolute ${node.float ? 'orbit-tile-float' : '-translate-x-1/2 -translate-y-1/2'}`}
+              className="absolute -translate-x-1/2 -translate-y-1/2"
               style={{
                 left: node.left,
                 top: node.top,
-                animationDelay: node.float ? node.floatDelay : undefined,
               }}
             >
               <div

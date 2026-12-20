@@ -4,7 +4,7 @@ import { education } from '@/data/portfolio'
 
 export default function EducationSection() {
   return (
-    <section aria-labelledby="education-title" className="grid gap-8 border-t border-rule py-14 md:gap-10 md:py-20 lg:py-24">
+    <section id="education" aria-labelledby="education-title" className="grid gap-8 border-t border-rule py-14 md:gap-10 md:py-20 lg:py-24">
       <Reveal>
         <SectionHeading label="EDUCATION" title="The foundation." id="education-title" />
       </Reveal>

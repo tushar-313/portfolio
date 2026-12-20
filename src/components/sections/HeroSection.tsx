@@ -14,7 +14,7 @@ export default function HeroSection() {
     <section aria-labelledby="intro-heading" className="flex flex-col items-start justify-between gap-12 py-16 md:flex-row md:items-center md:py-20 lg:py-28">
       <div className="grid min-w-0 justify-items-start gap-7">
         <p className={`${mono} hero-enter flex items-center gap-[9px] text-accent`} style={delay(0)}>
-          <Art name="dot" /> SOFTWARE ENGINEER / BUILDER
+          <Art name="dot" /> SOFTWARE ENGINEER & BUILDER
         </p>
         <div className="hero-enter" style={delay(60)}>
           <h1 id="intro-heading" className="font-inter-bold text-[clamp(46px,7.35vw,94px)] leading-[0.9681] font-bold tracking-[-0.07234em]">
@@ -31,10 +31,10 @@ export default function HeroSection() {
           <PendingLink
             href={profile.resume}
             label="View résumé"
-            className="group inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-ink px-[18px] py-3.5 font-inter-semi text-sm leading-[18px] font-semibold text-white transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-accent focus-visible:-translate-y-0.5 focus-visible:bg-accent focus-visible:outline-accent"
+            className="group inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-ink px-[18px] py-3.5 font-inter-semi text-sm leading-[18px] font-semibold text-white transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-accent focus-visible:-translate-y-0.5 focus-visible:bg-accent focus-visible:outline-accent active:translate-y-0 active:scale-[0.985]"
           >
             View résumé
-            <span className="inline-flex transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-focus-visible:translate-x-0.5 group-focus-visible:-translate-y-0.5">
+            <span className="inline-flex transition-transform duration-200 ease-out group-hover:translate-x-[3px] group-focus-visible:translate-x-[3px]">
               <Art name="resumeArrow" />
             </span>
           </PendingLink>
@@ -58,7 +58,7 @@ export default function HeroSection() {
           </a>
         </div>
       </div>
-      <div className="hero-portrait-enter self-center" style={delay(100)}>
+      <div className="hero-portrait-enter self-center lg:mr-8" style={delay(100)}>
         <PortraitSwitcher portraits={portraits} />
       </div>
     </section>

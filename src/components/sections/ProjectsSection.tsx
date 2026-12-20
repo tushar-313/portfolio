@@ -7,8 +7,8 @@ export default function ProjectsSection() {
   return (
     <section id="work" aria-labelledby="work-title" className="grid gap-8 border-t border-rule py-12 md:gap-10 md:py-16 lg:py-20">
       <Reveal className="grid gap-3">
-        <p className={`${mono} text-accent`}>SELECTED WORK</p>
-        <h2 id="work-title" className="font-inter-bold text-[clamp(39px,5vw,51px)] leading-[1.1765] font-bold tracking-[-2.8px]">
+        <p className={`${mono} heading-label text-accent`}>SELECTED WORK</p>
+        <h2 id="work-title" className="heading-title font-inter-bold text-[clamp(39px,5vw,51px)] leading-[1.1765] font-bold tracking-[-2.8px]">
           Things I’ve built.
         </h2>
       </Reveal>

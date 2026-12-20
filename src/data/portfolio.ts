@@ -3,7 +3,7 @@ import type { AchievementGroup, ExperienceItem, Profile, Project, SkillGroup } f
 export const profile: Profile = {
   name: 'Tushar Agarwal',
   tagline: 'Software, thoughtfully built.',
-  description: 'Computer Science student at IIIT Nagpur building full-stack applications and contributing to open source.',
+  description: 'Computer Science student at IIIT Nagpur building products, solving problems, and contributing to open source.',
 
   about: "I get bored pretty easily when I have nothing to do. I enjoy solving puzzles, playing around with a Rubik's Cube, and spending time at the table tennis table. I also love hanging out with friends. Basically, I like keeping myself busy, trying little challenges, and having a good time.",
   resume: '/documents/myresume.pdf',

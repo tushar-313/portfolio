@@ -32,7 +32,7 @@ export default function AchievementsSection() {
                       {title}
                     </h4>
                     <div className="col-start-2 grid min-w-0 gap-0.5 md:col-start-auto">
-                      <p className="font-inter-medium text-[15px] leading-[23px] font-medium text-accent">
+                      <p className="font-inter-medium text-[17px] leading-[23px] font-medium text-accent">
                         {highlight}
                       </p>
                       {detail && (

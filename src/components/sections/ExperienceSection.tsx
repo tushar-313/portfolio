@@ -5,7 +5,7 @@ import { mono } from '@/lib/styles'
 
 export default function ExperienceSection() {
   return (
-    <section aria-labelledby="experience-title" className="grid gap-8 border-t border-rule py-12 md:gap-10 md:py-16 lg:py-20">
+    <section id="experience" aria-labelledby="experience-title" className="grid gap-8 border-t border-rule py-12 md:gap-10 md:py-16 lg:py-20">
       <Reveal>
         <SectionHeading label="EXPERIENCE" title="Where I’ve contributed." id="experience-title" />
       </Reveal>

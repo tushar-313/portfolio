@@ -14,7 +14,7 @@ export const portraits = [
     src: '/images/portrait-illustraed.png',
     alt: 'Realistic illustrated portrait of Tushar in a blue shirt',
     label: 'Portrait',
-    position: '50% 0%',
+    position: '50% -5%',
     zoom: 2.15,
     offsetX: 12,
   },

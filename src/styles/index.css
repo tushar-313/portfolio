@@ -67,6 +67,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 72px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -86,9 +87,20 @@
       transition-duration: 0.01ms !important;
     }
 
-    .reveal {
+    .reveal,
+    .reveal .heading-label,
+    .reveal .heading-title {
       opacity: 1 !important;
       transform: none !important;
+    }
+
+    .orbit-dot-travel {
+      animation: none !important;
+    }
+
+    .portrait-accent-draw {
+      stroke-dashoffset: 0 !important;
+      animation: none !important;
     }
   }
 }
@@ -116,6 +128,15 @@
   }
 }
 
+@keyframes portrait-draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
 .hero-enter {
   animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--delay, 0ms);
@@ -124,6 +145,12 @@
 .hero-portrait-enter {
   animation: hero-portrait-in 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--delay, 100ms);
+}
+
+.portrait-accent-draw {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: portrait-draw 0.9s cubic-bezier(0.22, 1, 0.36, 1) 180ms forwards;
 }
 
 .reveal {
@@ -136,6 +163,25 @@
 }
 
 .reveal[data-visible='true'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal .heading-label,
+.reveal .heading-title {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal .heading-title {
+  transition-delay: 80ms;
+}
+
+.reveal[data-visible='true'] .heading-label,
+.reveal[data-visible='true'] .heading-title {
   opacity: 1;
   transform: translateY(0);
 }
@@ -158,7 +204,8 @@
 }
 
 .nav-link:hover::after,
-.nav-link:focus-visible::after {
+.nav-link:focus-visible::after,
+.nav-link[data-active='true']::after {
   transform: scaleX(1);
 }
 
@@ -171,26 +218,7 @@
   }
 }
 
-@keyframes orbit-float {
-  0%,
-  100% {
-    transform: translate(-50%, -50%) translateY(0);
-  }
-  50% {
-    transform: translate(-50%, -50%) translateY(-4px);
-  }
-}
-
-.orbit-spin-slow {
+.orbit-dot-travel {
   transform-origin: 230px 230px;
-  animation: orbit-spin 56s linear infinite;
-}
-
-.orbit-spin-reverse {
-  transform-origin: 230px 230px;
-  animation: orbit-spin 84s linear infinite reverse;
-}
-
-.orbit-tile-float {
-  animation: orbit-float 6s ease-in-out infinite;
+  animation: orbit-spin 10s linear infinite;
 }

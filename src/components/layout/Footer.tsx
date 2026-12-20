@@ -23,11 +23,11 @@ export default function Footer() {
             <a
               href={`mailto:${profile.email}`}
               aria-label={`Say hello — email ${profile.email}`}
-              className="group inline-flex min-h-12 items-center gap-3 rounded-sm bg-paper px-6 py-3 font-inter-semi text-base font-semibold text-ink transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#f5a28f] focus-visible:-translate-y-0.5 focus-visible:bg-[#f5a28f] focus-visible:outline-footer-text"
+              className="group inline-flex min-h-12 items-center gap-3 rounded-sm bg-paper px-6 py-3 font-inter-semi text-base font-semibold text-ink transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#f5a28f] focus-visible:-translate-y-0.5 focus-visible:bg-[#f5a28f] focus-visible:outline-footer-text active:translate-y-0 active:scale-[0.985]"
             >
               <SocialIcon name="gmail" />
               Say hello
-              <span aria-hidden="true" className="inline-block text-xl motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5">↗</span>
+              <span aria-hidden="true" className="inline-block text-xl motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out motion-safe:group-hover:translate-x-[3px] motion-safe:group-focus-visible:translate-x-[3px]">↗</span>
             </a>
             <SocialLinks showIcons className="flex-wrap gap-x-6 gap-y-2 text-[#d2c9b9]" />
           </Reveal>
