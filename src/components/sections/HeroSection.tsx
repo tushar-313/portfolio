@@ -16,7 +16,7 @@ export default function HeroSection() {
         <p className={`${mono} hero-enter flex items-center gap-[9px] text-accent`} style={delay(0)}>
           <Art name="dot" /> SOFTWARE ENGINEER & BUILDER
         </p>
-        <div className="hero-enter" style={delay(60)}>
+        <div className="hero-text-enter">
           <h1 id="intro-heading" className="font-inter-bold text-[clamp(46px,7.35vw,94px)] leading-[0.9681] font-bold tracking-[-0.07234em]">
             {profile.name}
           </h1>
@@ -24,10 +24,10 @@ export default function HeroSection() {
             {profile.tagline}
           </p>
         </div>
-        <p className="hero-enter max-w-[510px] text-[18px] leading-7 text-muted" style={delay(120)}>
+        <p className="hero-text-enter max-w-[510px] text-[18px] leading-7 text-muted">
           {profile.description}
         </p>
-        <div className="hero-enter flex flex-wrap items-center gap-x-5 gap-y-3" style={delay(180)}>
+        <div className="hero-enter flex flex-wrap items-center gap-x-5 gap-y-3" style={delay(120)}>
           <PendingLink
             href={profile.resume}
             label="View résumé"

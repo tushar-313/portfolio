@@ -12,23 +12,23 @@ export default function SkillsSection() {
     >
       <Reveal className="grid gap-6 md:gap-7">
         <SectionHeading label="TECHNICAL SKILLS" title="Tools of the trade." id="skills-title" />
-        <dl className="divide-y divide-rule">
+        <ol className="m-0 list-none divide-y divide-rule p-0">
           {skills.map(({ category, items }, index) => (
-            <div key={category} className="grid grid-cols-[44px_minmax(0,1fr)] items-center gap-4 py-3.5 first:pt-0 last:pb-0 sm:grid-cols-[52px_minmax(0,1fr)] sm:gap-5">
+            <li key={category} className="grid grid-cols-[44px_minmax(0,1fr)] items-center gap-4 py-3.5 first:pt-0 last:pb-0 sm:grid-cols-[52px_minmax(0,1fr)] sm:gap-5">
               <span aria-hidden="true" className="font-plex text-[24px] leading-none font-medium tracking-[-0.02em] text-accent sm:text-[28px]">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <div className="grid gap-1 border-l border-rule pl-4 sm:pl-5">
-                <dt className="font-inter-semi text-[17px] leading-6 font-semibold text-ink sm:text-[18px]">
+                <h3 className="font-inter-semi text-[17px] leading-6 font-semibold text-ink sm:text-[18px]">
                   {category}
-                </dt>
-                <dd className="text-[15px] leading-6 text-muted">
+                </h3>
+                <p className="text-[15px] leading-6 text-muted">
                   {items.join(', ')}
-                </dd>
+                </p>
               </div>
-            </div>
+            </li>
           ))}
-        </dl>
+        </ol>
       </Reveal>
       <Reveal delay={100}>
         <EngineeringOrbit />

@@ -2,57 +2,33 @@
 
 @font-face {
   font-family: 'IBM Plex Mono:Medium';
-  src: url('https://static.figma.com/font/IBMPlexMono-Medium_3') format('woff2');
+  src: url('/fonts/ibm-plex-mono-500-latin.woff2') format('woff2');
   font-style: normal;
   font-weight: 500;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Inter:Bold';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-family: 'Inter';
+  src: url('/fonts/inter-var-latin.woff2') format('woff2');
   font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Inter:Medium';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Inter:Regular';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Inter:Semi Bold';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 600;
+  font-weight: 400 700;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Lora:Italic';
-  src: url('https://static.figma.com/font/Lora-Italic_wght__2') format('woff2');
+  src: url('/fonts/lora-400-italic-latin.woff2') format('woff2');
   font-style: italic;
   font-weight: 400;
   font-display: swap;
 }
 
 @theme {
-  --font-inter: 'Inter:Regular', Arial, sans-serif;
-  --font-inter-medium: 'Inter:Medium', Arial, sans-serif;
-  --font-inter-semi: 'Inter:Semi Bold', Arial, sans-serif;
-  --font-inter-bold: 'Inter:Bold', Arial, sans-serif;
+  --font-inter: 'Inter', Arial, sans-serif;
+  --font-inter-medium: 'Inter', Arial, sans-serif;
+  --font-inter-semi: 'Inter', Arial, sans-serif;
+  --font-inter-bold: 'Inter', Arial, sans-serif;
   --font-plex: 'IBM Plex Mono:Medium', monospace;
   --font-lora: 'Lora:Italic', Georgia, serif;
   --color-paper: #f7f4eb;
@@ -98,6 +74,11 @@
       animation: none !important;
     }
 
+    .hero-text-enter {
+      transform: none !important;
+      animation: none !important;
+    }
+
     .portrait-accent-draw {
       stroke-dashoffset: 0 !important;
       animation: none !important;
@@ -137,9 +118,22 @@
   }
 }
 
+@keyframes hero-lift {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
 .hero-enter {
   animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--delay, 0ms);
+}
+
+.hero-text-enter {
+  animation: hero-lift 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hero-portrait-enter {

@@ -2,6 +2,9 @@ import { useState } from 'react'
 
 export interface PortraitOption {
   src: string
+  srcSet?: string
+  width?: number
+  height?: number
   alt: string
   label: string
   position?: string
@@ -14,7 +17,7 @@ interface PortraitSwitcherProps {
   className?: string
 }
 
-function PortraitImage({ portrait }: { portrait: PortraitOption }) {
+function PortraitImage({ portrait, priority }: { portrait: PortraitOption; priority: boolean }) {
   const [failed, setFailed] = useState(false)
 
   if (failed || !portrait.src) {
@@ -28,6 +31,10 @@ function PortraitImage({ portrait }: { portrait: PortraitOption }) {
   return (
     <img
       src={portrait.src}
+      srcSet={portrait.srcSet}
+      sizes={portrait.srcSet ? '(min-width: 1024px) 328px, (min-width: 768px) 250px, 280px' : undefined}
+      width={portrait.width}
+      height={portrait.height}
       alt={portrait.alt}
       onError={() => setFailed(true)}
       className="h-full w-full object-cover"
@@ -37,7 +44,9 @@ function PortraitImage({ portrait }: { portrait: PortraitOption }) {
         transformOrigin: '50% 0%',
       }}
       draggable={false}
-      decoding="async"
+      loading={priority ? 'eager' : 'lazy'}
+      decoding={priority ? 'sync' : 'async'}
+      fetchPriority={priority ? 'high' : 'auto'}
     />
   )
 }
@@ -78,7 +87,7 @@ export default function PortraitSwitcher({ portraits, className = '' }: Portrait
                 aria-hidden={selected !== index}
                 className={`pointer-events-none absolute inset-0 motion-safe:transition-[opacity,transform] motion-safe:duration-300 motion-safe:ease-out ${selected === index ? 'z-10 scale-100 opacity-100' : 'z-0 opacity-0 motion-safe:scale-[0.98]'}`}
               >
-                <PortraitImage portrait={portrait} />
+                <PortraitImage portrait={portrait} priority={index === 0} />
               </span>
             ))}
           </span>
