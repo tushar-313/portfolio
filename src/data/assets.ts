@@ -31,12 +31,6 @@ export const assets: Record<AssetName, AssetSpec> = {
     height: 7,
     fallback: '·',
   },
-  portrait: {
-    src: '/images/portrait.svg',
-    width: 171.25,
-    height: 179.25,
-    fallback: 'Portrait unavailable',
-  },
   window: {
     src: '/icons/window.svg',
     width: 23,

@@ -52,7 +52,6 @@ export type AssetName =
   | 'resumeArrow'
   | 'emailArrow'
   | 'dot'
-  | 'portrait'
   | 'window'
   | 'terminal'
 
