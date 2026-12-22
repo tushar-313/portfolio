@@ -4,7 +4,7 @@ import { profile } from '@/data/portfolio'
 import { frame } from '@/lib/styles'
 
 const navItemClass =
-  'nav-link inline-flex min-h-11 items-center font-inter-medium font-medium text-ink transition-colors duration-200 hover:text-accent focus-visible:text-accent data-[active=true]:text-accent'
+  'nav-link inline-flex min-h-11 items-center font-manrope font-medium text-ink transition-colors duration-200 hover:text-accent focus-visible:text-accent data-[active=true]:text-accent'
 
 const primaryItems = [
   { id: 'work', label: 'Work', href: '#work' },
@@ -108,7 +108,7 @@ export default function Header() {
     <header ref={headerRef} className="sticky top-0 z-40 w-full bg-paper">
       <div className={frame}>
         <div className="flex items-center justify-between gap-4 border-b border-rule py-2.5 sm:py-3">
-          <a href="#top" className="flex min-h-11 shrink-0 items-center gap-2.5 font-inter-bold text-[17px] leading-[21px] font-bold tracking-[-0.45px]">
+          <a href="#top" className="flex min-h-11 shrink-0 items-center gap-2.5 font-manrope text-[17px] leading-[21px] font-bold tracking-[-0.03em]">
             <Art name="monogram" />
             {profile.name}
           </a>
@@ -161,7 +161,7 @@ export default function Header() {
                         href={href}
                         aria-current={activeId === id ? 'location' : undefined}
                         onClick={() => setOpen(false)}
-                        className={`block px-4 py-2 font-inter-medium text-sm leading-5 font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${activeId === id ? 'text-accent' : 'text-ink'}`}
+                        className={`block px-4 py-2 font-manrope text-sm leading-5 font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${activeId === id ? 'text-accent' : 'text-ink'}`}
                       >
                         {label}
                       </a>
@@ -209,7 +209,7 @@ export default function Header() {
                 href={href}
                 aria-current={activeId === id ? 'location' : undefined}
                 onClick={closeMobileMenu}
-                className={`inline-flex min-h-11 items-center border-b border-rule/60 font-inter-medium text-base font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${activeId === id ? 'text-accent' : 'text-ink'}`}
+                className={`inline-flex min-h-11 items-center border-b border-rule/60 font-manrope text-base font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${activeId === id ? 'text-accent' : 'text-ink'}`}
               >
                 {label}
               </a>
@@ -220,7 +220,7 @@ export default function Header() {
                 aria-expanded={mobileMoreOpen}
                 aria-controls="mobile-more-menu"
                 onClick={() => setMobileMoreOpen((prev) => !prev)}
-                className={`inline-flex min-h-11 w-full cursor-pointer items-center justify-between font-inter-medium text-base font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${isMoreActive ? 'text-accent' : 'text-ink'}`}
+                className={`inline-flex min-h-11 w-full cursor-pointer items-center justify-between font-manrope text-base font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${isMoreActive ? 'text-accent' : 'text-ink'}`}
               >
                 More
                 <svg
@@ -243,7 +243,7 @@ export default function Header() {
                         href={href}
                         aria-current={activeId === id ? 'location' : undefined}
                         onClick={closeMobileMenu}
-                        className={`inline-flex min-h-11 w-full items-center font-inter-medium text-[15px] font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${activeId === id ? 'text-accent' : 'text-muted'}`}
+                        className={`inline-flex min-h-11 w-full items-center font-manrope text-[15px] font-medium transition-colors duration-150 hover:text-accent focus-visible:text-accent ${activeId === id ? 'text-accent' : 'text-muted'}`}
                       >
                         {label}
                       </a>

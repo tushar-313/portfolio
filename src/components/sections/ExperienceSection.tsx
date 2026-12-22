@@ -22,18 +22,18 @@ export default function ExperienceSection() {
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <div className="grid min-w-0 gap-1">
-                  <h3 className="font-inter-semi text-[19px] leading-[25px] font-semibold tracking-[-0.35px] text-ink">
+                  <h3 className="font-manrope text-[19px] leading-[25px] font-semibold tracking-[-0.02em] text-ink">
                     {role}
                   </h3>
-                  <p className="text-[15px] leading-[22px] text-muted">{organization}</p>
+                  <p className="font-manrope text-[14.5px] leading-[22px] text-muted">{organization}</p>
                   {dates && <p className={`${mono} pt-1 text-accent`}>{dates}</p>}
                 </div>
               </div>
-              <ul className="grid min-w-0 max-w-[62ch] gap-2 pl-[34px] text-[15px] leading-[24px] text-muted md:pl-0">
+              <ul className="grid min-w-0 max-w-[62ch] gap-2 pl-[34px] font-newsreader text-[16.5px] leading-[1.6] text-muted md:pl-0">
                 {contributions.map((contribution) => (
                   <li
                     key={contribution}
-                    className="relative pl-4 before:absolute before:top-[9px] before:left-0 before:size-1.5 before:rounded-full before:bg-accent before:content-['']"
+                    className="relative pl-4 before:absolute before:top-[11px] before:left-0 before:size-1.5 before:rounded-full before:bg-accent before:content-['']"
                   >
                     {contribution}
                   </li>

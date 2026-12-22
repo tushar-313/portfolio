@@ -12,7 +12,7 @@ import { frame } from '@/lib/styles'
 
 export default function App() {
   return (
-    <div id="top" className="min-h-dvh bg-paper font-inter text-ink">
+    <div id="top" className="min-h-dvh bg-paper font-manrope text-ink">
       <Header />
       <main className={frame}>
         <HeroSection />

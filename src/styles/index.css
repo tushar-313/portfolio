@@ -9,28 +9,33 @@
 }
 
 @font-face {
-  font-family: 'Inter';
-  src: url('/fonts/inter-var-latin.woff2') format('woff2');
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-var-latin.woff2') format('woff2');
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Lora:Italic';
-  src: url('/fonts/lora-400-italic-latin.woff2') format('woff2');
+  font-family: 'Newsreader';
+  src: url('/fonts/newsreader-400-500-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/fonts/newsreader-400-italic-latin.woff2') format('woff2');
   font-style: italic;
   font-weight: 400;
   font-display: swap;
 }
 
 @theme {
-  --font-inter: 'Inter', Arial, sans-serif;
-  --font-inter-medium: 'Inter', Arial, sans-serif;
-  --font-inter-semi: 'Inter', Arial, sans-serif;
-  --font-inter-bold: 'Inter', Arial, sans-serif;
+  --font-manrope: 'Manrope', Arial, sans-serif;
+  --font-newsreader: 'Newsreader', Georgia, serif;
   --font-plex: 'IBM Plex Mono:Medium', monospace;
-  --font-lora: 'Lora:Italic', Georgia, serif;
   --color-paper: #f7f4eb;
   --color-ink: #211f1c;
   --color-muted: #625c54;

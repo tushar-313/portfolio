@@ -19,10 +19,10 @@ export default function SkillsSection() {
                 {String(index + 1).padStart(2, '0')}
               </span>
               <div className="grid gap-1 border-l border-rule pl-4 sm:pl-5">
-                <h3 className="font-inter-semi text-[17px] leading-6 font-semibold text-ink sm:text-[18px]">
+                <h3 className="font-manrope text-[17px] leading-6 font-semibold text-ink sm:text-[18px]">
                   {category}
                 </h3>
-                <p className="text-[15px] leading-6 text-muted">
+                <p className="font-newsreader text-[16px] leading-[1.55] text-muted">
                   {items.join(', ')}
                 </p>
               </div>

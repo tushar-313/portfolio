@@ -13,14 +13,22 @@ export interface Project {
   name: string
   description: string
   tags: string
-  address: string
   category: string
-  tab: string
-  screen: string
-  columns: readonly string[]
-  backing: string
+  collection: 'independent' | 'collaborative' | 'unlisted'
+  context?: string
+  contribution?: string
+  highlights?: readonly { title: string; description: string }[]
+  note?: string
+  image?: { src: string; alt: string; caption: string; width: number; height: number }
   github: string
   demo: string
+  credits?: string
+  // Retained metadata from the original project records.
+  address?: string
+  tab?: string
+  screen?: string
+  columns?: readonly string[]
+  backing?: string
 }
 
 export interface ExperienceItem {

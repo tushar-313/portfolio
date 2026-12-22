@@ -28,15 +28,15 @@ export default function AchievementsSection() {
                     <span className={`${mono} pt-[3px] tracking-[1.05px] text-accent`} aria-hidden="true">
                       {number}
                     </span>
-                    <h4 className="min-w-0 font-inter-semi text-[17px] leading-[24px] font-semibold tracking-[-0.25px] text-ink sm:text-[18px]">
+                    <h4 className="min-w-0 font-manrope text-[17px] leading-[24px] font-semibold tracking-[-0.015em] text-ink sm:text-[18px]">
                       {title}
                     </h4>
                     <div className="col-start-2 grid min-w-0 gap-0.5 md:col-start-auto">
-                      <p className="font-inter-medium text-[17px] leading-[23px] font-medium text-accent">
+                      <p className="font-manrope text-[16.5px] leading-[23px] font-medium text-accent">
                         {highlight}
                       </p>
                       {detail && (
-                        <p className="max-w-[62ch] text-[15px] leading-[23px] text-muted">
+                        <p className="max-w-[62ch] font-newsreader text-[16px] leading-[1.58] text-muted">
                           {detail}
                         </p>
                       )}

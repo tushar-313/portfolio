@@ -17,21 +17,21 @@ export default function HeroSection() {
           <Art name="dot" /> SOFTWARE ENGINEER & BUILDER
         </p>
         <div className="hero-text-enter">
-          <h1 id="intro-heading" className="font-inter-bold text-[clamp(46px,7.35vw,94px)] leading-[0.9681] font-bold tracking-[-0.07234em]">
+          <h1 id="intro-heading" className="font-manrope text-[clamp(46px,7.35vw,92px)] leading-[0.98] font-bold tracking-[-0.045em]">
             {profile.name}
           </h1>
-          <p className="mt-3 max-w-[670px] font-lora text-[clamp(28px,3.6vw,44px)] leading-[1.2] tracking-[-0.03em] text-accent italic">
+          <p className="mt-3 max-w-[670px] font-newsreader text-[clamp(30px,3.8vw,46px)] leading-[1.18] tracking-[-0.02em] text-accent italic">
             {profile.tagline}
           </p>
         </div>
-        <p className="hero-text-enter max-w-[510px] text-[18px] leading-7 text-muted">
+        <p className="hero-text-enter max-w-[510px] font-newsreader text-[18px] leading-[1.6] text-muted md:text-[19px]">
           {profile.description}
         </p>
         <div className="hero-enter flex flex-wrap items-center gap-x-5 gap-y-3" style={delay(120)}>
           <PendingLink
             href={profile.resume}
             label="View résumé"
-            className="group inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-ink px-[18px] py-3.5 font-inter-semi text-sm leading-[18px] font-semibold text-white transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-accent focus-visible:-translate-y-0.5 focus-visible:bg-accent focus-visible:outline-accent active:translate-y-0 active:scale-[0.985]"
+            className="group inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-ink px-[18px] py-3.5 font-manrope text-sm leading-[18px] font-semibold text-white transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-accent focus-visible:-translate-y-0.5 focus-visible:bg-accent focus-visible:outline-accent active:translate-y-0 active:scale-[0.985]"
           >
             View résumé
             <span className="inline-flex transition-transform duration-200 ease-out group-hover:translate-x-[3px] group-focus-visible:translate-x-[3px]">

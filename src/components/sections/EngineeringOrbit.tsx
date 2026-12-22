@@ -134,7 +134,7 @@ export default function EngineeringOrbit() {
                 className="flex min-w-[60px] flex-col items-center justify-center gap-1 rounded-2xl border border-rule/80 bg-paper px-2.5 py-2 text-accent shadow-[0_6px_18px_-10px_rgba(33,31,28,0.16)] transition-[transform,border-color,box-shadow] duration-200 ease-out hover:-translate-y-0.5 hover:border-accent/45 hover:shadow-[0_10px_24px_-10px_rgba(177,61,44,0.24)] sm:min-w-[78px] sm:gap-1.5 sm:px-3 sm:py-2.5"
               >
                 <TechOrbitIcon name={node.id} className="size-5 sm:size-6" />
-                <span className="font-inter-medium text-[9.5px] leading-tight font-medium whitespace-nowrap text-ink sm:text-[11px]">
+                <span className="font-manrope text-[9.5px] leading-tight font-medium whitespace-nowrap text-ink sm:text-[11px]">
                   {node.label}
                 </span>
               </div>
@@ -144,7 +144,7 @@ export default function EngineeringOrbit() {
       </div>
 
       {/* Editorial caption */}
-      <figcaption className="mt-2 max-w-[260px] border-l-2 border-accent pl-3.5 text-left font-lora text-[16px] leading-6 text-accent/90 italic sm:mt-3 lg:mr-6">
+      <figcaption className="mt-2 max-w-[260px] border-l-2 border-accent pl-3.5 text-left font-newsreader text-[17px] leading-[1.5] text-accent/90 italic sm:mt-3 lg:mr-6">
         A focused stack for building scalable and reliable systems.
       </figcaption>
     </figure>

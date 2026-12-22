@@ -11,19 +11,19 @@ export default function Footer() {
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:gap-16">
           <Reveal className="grid min-w-0 justify-items-start gap-6">
             <p className={`${mono} text-[#d2c9b9]`}>CONTACT</p>
-            <h2 id="contact-heading" className="max-w-[900px] text-[clamp(32px,5vw,56px)] leading-[1.08] tracking-[-0.045em]">
-              <span className="block font-inter-bold font-bold">Let’s make</span>
-              <span className="mt-2 block font-lora text-[#f5a28f] italic">something happen.</span>
+            <h2 id="contact-heading" className="max-w-[900px] text-[clamp(32px,5vw,56px)] leading-[1.08] tracking-[-0.03em]">
+              <span className="block font-manrope font-bold">Let’s make</span>
+              <span className="mt-2 block font-newsreader text-[#f5a28f] italic">something happen.</span>
             </h2>
           </Reveal>
           <Reveal delay={90} className="grid min-w-0 justify-items-start gap-6">
-            <p className="max-w-[510px] text-base leading-7 text-[#d2c9b9] md:text-lg md:leading-8">
+            <p className="max-w-[510px] font-newsreader text-[18px] leading-[1.6] text-[#d2c9b9] md:text-[19px]">
               A project, an internship opportunity, or a conversation about software—my inbox is open.
             </p>
             <a
               href={`mailto:${profile.email}`}
               aria-label={`Say hello — email ${profile.email}`}
-              className="group inline-flex min-h-12 items-center gap-3 rounded-sm bg-paper px-6 py-3 font-inter-semi text-base font-semibold text-ink transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#f5a28f] focus-visible:-translate-y-0.5 focus-visible:bg-[#f5a28f] focus-visible:outline-footer-text active:translate-y-0 active:scale-[0.985]"
+              className="group inline-flex min-h-12 items-center gap-3 rounded-sm bg-paper px-6 py-3 font-manrope text-base font-semibold text-ink transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#f5a28f] focus-visible:-translate-y-0.5 focus-visible:bg-[#f5a28f] focus-visible:outline-footer-text active:translate-y-0 active:scale-[0.985]"
             >
               <SocialIcon name="gmail" />
               Say hello

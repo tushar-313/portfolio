@@ -11,7 +11,7 @@ export default function TechnicalSideSection() {
         <SectionHeading label="TECHNICAL INTERESTS" title="The Technical Side" id="technical-side-title" />
       </Reveal>
       <Reveal delay={80} className="grid justify-items-start gap-5">
-        <p className="w-full max-w-[1100px] text-lg leading-8 text-muted md:text-[19px]">
+        <p className="w-full max-w-[1100px] font-newsreader text-[17px] leading-[1.65] text-muted md:text-[18px]">
           {technicalSide.description}
         </p>
         <ul aria-label="Developer and competitive programming profiles" className="flex flex-wrap items-center gap-3">
