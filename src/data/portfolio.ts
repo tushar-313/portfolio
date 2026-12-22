@@ -5,7 +5,7 @@ export const profile: Profile = {
   tagline: 'Software, thoughtfully built.',
   description: 'Computer Science student at IIIT Nagpur building products, solving problems, and contributing to open source.',
 
-  about: "I get bored pretty easily when I have nothing to do. I enjoy solving puzzles, playing around with a Rubik's Cube, and spending time at the table tennis table. I also love hanging out with friends. Basically, I like keeping myself busy, trying little challenges, and having a good time.",
+  about: "I like having something to figure out, whether it's a puzzle, a Rubik's Cube, or a new challenge at the table tennis table. I also love hanging out with friends. Basically, I like keeping myself busy, trying little challenges, and having a good time.",
   resume: '/documents/myresume.pdf',
   github: 'https://github.com/tushar-313',
   linkedin: 'https://www.linkedin.com/in/tushar-agarwal-205b01374/',
@@ -29,9 +29,10 @@ export const projects: readonly Project[] = [
   {
     name: 'Startup Street',
     collection: 'independent',
+    status: 'Building',
     category: 'EVENT ECONOMY · BACKEND ENGINEERING',
     context: 'Independently built · E-Summit, IIIT Nagpur',
-    description: 'An event economy and transaction management platform independently developed for E-Summit at IIIT Nagpur. Built around participant wallets, accountable transactions, and organiser controls.',
+    description: 'An event economy platform for E-Summit at IIIT Nagpur with Google OAuth, participant wallets, and QR transactions—backed by a PostgreSQL double-entry ledger with immutable postings.',
     tags: 'Next.js / TypeScript / Tailwind CSS / Node.js / Express.js / PostgreSQL',
     highlights: [
       { title: 'Ledger-led accounting', description: 'PostgreSQL-backed double-entry ledger with immutable transaction postings and database-controlled wallet balances.' },
@@ -46,7 +47,7 @@ export const projects: readonly Project[] = [
     collection: 'independent',
     category: 'TEXTILE ANALYSIS PROTOTYPE',
     context: 'Independently built · Solo hackathon',
-    description: 'A full-stack textile analysis platform built as a solo hackathon project, connecting fabric image uploads to searchable history and downloadable reports.',
+    description: 'A solo hackathon textile-analysis prototype combining authenticated Supabase uploads, browser-based OCR, voice search, and downloadable reports. Analysis values are simulated, not validated measurements.',
     tags: 'React / Next.js / TypeScript / Tailwind CSS / FastAPI / PostgreSQL / Supabase',
     highlights: [
       { title: 'Image-to-report workflow', description: 'Authenticated image uploads, file validation, storage limits, and downloadable reports backed by Supabase.' },
@@ -62,7 +63,7 @@ export const projects: readonly Project[] = [
     collection: 'independent',
     category: 'DEVELOPER TOOLS · BROWSER EXTENSION',
     context: 'Independently built · Local-first extension',
-    description: 'A browser extension that brings an integrated coding workspace and problem-solving tools to the CSES Problem Set, keeping the problem, editor, and submission workflow together.',
+    description: 'A local-first browser extension adding a split-screen CodeMirror 6 workspace, problem search, and bookmarks to CSES, with IndexedDB draft version history and native submissions.',
     tags: 'React / TypeScript / Vite / Tailwind CSS / CodeMirror 6 / Browser APIs / IndexedDB',
     highlights: [
       { title: 'One coding workspace', description: 'CodeMirror 6, a split-screen problem view, and the native CSES submission workflow.' },
@@ -71,6 +72,7 @@ export const projects: readonly Project[] = [
     ],
     image: { src: '/images/projects/cses-workspace.jpg', alt: 'CSES Enhanced showing the Number Spiral problem beside its CodeMirror editor.', caption: 'Actual extension · Split-screen coding workspace', width: 1024, height: 617 },
     github: 'https://github.com/tushar-313/CSES-extension',
+    release: 'https://github.com/tushar-313/CSES-extension/releases/latest',
     demo: '',
   },
   {
@@ -78,7 +80,7 @@ export const projects: readonly Project[] = [
     collection: 'independent',
     category: 'LOCAL-FIRST EVENT SOFTWARE',
     context: 'Independently built · Used at TantraFiesta ’26',
-    description: 'Event-control software built and used for Last Man Standing at IIIT Nagpur. Supported live event operations for 20 teams and 80 participants at TantraFiesta ’26.',
+    description: 'Event-control software used by 20 teams at TantraFiesta ’26, combining timed rounds and power cards with IndexedDB persistence, question deduplication, and validated backup/restore.',
     tags: 'React / TypeScript / Vite / Tailwind CSS / IndexedDB',
     highlights: [
       { title: 'Controlled game progression', description: 'Timed rounds, question deduplication, and organiser-controlled power-card mechanics.' },
@@ -101,7 +103,7 @@ export const projects: readonly Project[] = [
   },
   {
     name: 'InterviewIQ',
-    collection: 'collaborative',
+    collection: 'unlisted',
     category: 'TEAM HACKATHON',
     description: 'Interview-practice prototype with AI conversation, résumé analysis, and speech-transcription endpoints.',
     contribution: 'Contributed PDF résumé parsing with pypdf.',
@@ -117,18 +119,18 @@ export const projects: readonly Project[] = [
     contribution: 'Team member · Smart India Hackathon.',
     tags: 'Python / FastAPI / SQLite / Plotly / Shapely',
     github: 'https://github.com/tushar-313/3D_ULPIN_SIH',
-    demo: '',
+    demo: 'https://threed-ulpin-cadastre-vpus.onrender.com/app',
+    demoLabel: 'Visit Site',
   },
   {
     name: 'TantraFiesta',
     collection: 'collaborative',
     category: 'OFFICIAL COLLEGE FEST WEBSITE',
-    description: 'Collaboratively developed website for IIIT Nagpur’s annual technical festival, presenting events, festival information, and registration links.',
+    description: "A full-stack platform for IIIT Nagpur's annual technical festival, built with Next.js and Express, backed by PostgreSQL and deployed on a VPS.",
     contribution: 'Full Stack Developer · Website team.',
-    tags: 'React / Next.js',
+    tags: 'Next.js / Express.js / Node.js / PostgreSQL',
     github: '',
     demo: 'https://www.tantrafiesta.in/',
-    credits: 'https://www.tantrafiesta.in/developers',
   },
   {
     name: 'CommerceOS',
@@ -160,7 +162,7 @@ export const experience: readonly ExperienceItem[] = [
     organization: 'E-Summit · IIIT Nagpur',
     contributions: [
       'Contributed to the development of the E-Summit website.',
-      "Built Startup Street, the event's points and transaction management platform.",
+      "Independently built Startup Street, the event's points and transaction management platform.",
     ],
   },
   {

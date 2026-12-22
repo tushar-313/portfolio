@@ -153,7 +153,7 @@ export default function Header() {
                 <ul
                   id="more-nav-menu"
                   aria-label="More sections"
-                  className="absolute top-full right-0 z-30 mt-1 min-w-[160px] rounded-md border border-rule bg-paper py-1.5 shadow-[0_8px_24px_-12px_rgba(33,31,28,0.16)]"
+                  className="menu-enter absolute top-full right-0 z-30 mt-1 min-w-[160px] rounded-md border border-rule bg-paper py-1.5 shadow-[0_8px_24px_-12px_rgba(33,31,28,0.16)]"
                 >
                   {moreItems.map(({ id, label, href }) => (
                     <li key={href}>
@@ -200,7 +200,7 @@ export default function Header() {
         <nav
           id="mobile-nav-menu"
           aria-label="Mobile navigation"
-          className="border-b border-rule bg-paper md:hidden"
+          className="menu-enter border-b border-rule bg-paper md:hidden"
         >
           <div className={`${frame} grid py-2`}>
             {primaryItems.map(({ id, label, href }) => (

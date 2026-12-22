@@ -1,4 +1,4 @@
-import FeaturedProject from '@/components/sections/FeaturedProject'
+import IndependentProjectCard from '@/components/sections/IndependentProjectCard'
 import ProjectCard from '@/components/sections/ProjectCard'
 import Reveal from '@/components/ui/Reveal'
 import { projects } from '@/data/portfolio'
@@ -19,21 +19,19 @@ export default function ProjectsSection() {
       <section aria-labelledby="independent-title">
         <div className="mb-6 grid gap-2">
           <h3 id="independent-title" className="font-manrope text-xl leading-7 font-semibold tracking-[-0.02em]">Independently Built</h3>
-          <p className="font-newsreader text-lg leading-7 text-muted">From personal tools to software used at live events.</p>
         </div>
-        <ol className="m-0 list-none p-0">
+        <ol className="m-0 grid list-none gap-5 p-0 md:grid-cols-2 xl:gap-6">
           {independentProjects.map((project, index) => (
-            <FeaturedProject key={project.name} project={project} index={index} />
+            <IndependentProjectCard key={project.name} project={project} index={index} />
           ))}
         </ol>
       </section>
       <section aria-labelledby="collaborative-title" className="grid gap-7">
         <div className="grid gap-2">
           <h3 id="collaborative-title" className="font-manrope text-xl leading-7 font-semibold tracking-[-0.02em]">Collaborative &amp; Hackathon Work</h3>
-          <p className="font-newsreader text-lg leading-7 text-muted">Shared projects, with my contribution in context.</p>
         </div>
-        <ul className="m-0 grid list-none gap-x-8 gap-y-4 p-0 md:grid-cols-2 lg:auto-rows-fr lg:grid-cols-3">
-          {collaborativeProjects.map((project) => <ProjectCard key={project.name} project={project} />)}
+        <ul className="m-0 grid list-none gap-5 p-0 md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 xl:gap-6">
+          {collaborativeProjects.map((project, index) => <ProjectCard key={project.name} project={project} delay={index * 60} />)}
         </ul>
       </section>
     </section>

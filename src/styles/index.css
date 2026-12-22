@@ -75,10 +75,6 @@
       transform: none !important;
     }
 
-    .orbit-dot-travel {
-      animation: none !important;
-    }
-
     .hero-text-enter {
       transform: none !important;
       animation: none !important;
@@ -87,6 +83,19 @@
     .portrait-accent-draw {
       stroke-dashoffset: 0 !important;
       animation: none !important;
+    }
+
+    .menu-enter {
+      animation: none !important;
+    }
+
+    .editorial-link::after {
+      transition: none !important;
+    }
+
+    .project-image-zoom {
+      transform: none !important;
+      transition: none !important;
     }
   }
 }
@@ -208,16 +217,60 @@
   transform: scaleX(1);
 }
 
-@keyframes orbit-spin {
+@keyframes menu-enter {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(-4px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-.orbit-dot-travel {
-  transform-origin: 230px 230px;
-  animation: orbit-spin 10s linear infinite;
+.menu-enter {
+  animation: menu-enter 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.editorial-link {
+  position: relative;
+  text-decoration: none;
+}
+
+.editorial-link::before,
+.editorial-link::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 9px;
+  left: 0;
+  height: 1px;
+  pointer-events: none;
+}
+
+.editorial-link::before {
+  background-color: var(--color-rule);
+}
+
+.editorial-link::after {
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.project-image-zoom {
+  transform-origin: center;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .project-image-zoom {
+    transform: scale(1.025);
+  }
 }

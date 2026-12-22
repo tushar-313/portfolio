@@ -16,7 +16,7 @@ export default function ExperienceSection() {
             key={role}
             className="group border-b border-rule py-6 transition-colors duration-200 ease-out first:pt-0 last:border-b-0 last:pb-0 hover:border-muted/55 md:py-7"
           >
-            <div className="grid gap-3.5 transition-transform duration-200 ease-out group-hover:-translate-y-0.5 md:grid-cols-[minmax(0,360px)_minmax(0,1fr)] md:items-start md:gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)] lg:gap-8">
+            <div className="grid gap-3.5 md:grid-cols-[minmax(0,360px)_minmax(0,1fr)] md:items-start md:gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)] lg:gap-8">
               <div className="flex min-w-0 items-start gap-4">
                 <span className={`${mono} shrink-0 pt-[3px] tracking-[1.05px] text-accent`} aria-hidden="true">
                   {String(index + 1).padStart(2, '0')}

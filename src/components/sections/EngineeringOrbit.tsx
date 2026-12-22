@@ -7,18 +7,16 @@ interface OrbitNode {
   fullName: string
   left: string
   top: string
-  floatDelay: string
-  float?: boolean
 }
 
 const orbitNodes: readonly OrbitNode[] = [
-  { id: 'react', label: 'React', fullName: 'React', left: '50%', top: '13.9%', floatDelay: '0s', float: true },
-  { id: 'typescript', label: 'TypeScript', fullName: 'TypeScript', left: '78.2%', top: '27.5%', floatDelay: '-1.4s', float: true },
-  { id: 'postgresql', label: 'PostgreSQL', fullName: 'PostgreSQL', left: '85.2%', top: '58%', floatDelay: '-2.6s' },
-  { id: 'docker', label: 'Docker', fullName: 'Docker', left: '65.7%', top: '82.5%', floatDelay: '-0.8s', float: true },
-  { id: 'git', label: 'Git', fullName: 'Git', left: '34.3%', top: '82.5%', floatDelay: '-3.1s' },
-  { id: 'python', label: 'Python', fullName: 'Python', left: '14.8%', top: '58%', floatDelay: '-2.0s', float: true },
-  { id: 'nodejs', label: 'Node.js', fullName: 'Node.js', left: '21.8%', top: '27.5%', floatDelay: '-4.0s' },
+  { id: 'react', label: 'React', fullName: 'React', left: '50%', top: '13.9%' },
+  { id: 'typescript', label: 'TypeScript', fullName: 'TypeScript', left: '78.2%', top: '27.5%' },
+  { id: 'postgresql', label: 'PostgreSQL', fullName: 'PostgreSQL', left: '85.2%', top: '58%' },
+  { id: 'docker', label: 'Docker', fullName: 'Docker', left: '65.7%', top: '82.5%' },
+  { id: 'git', label: 'Git', fullName: 'Git', left: '34.3%', top: '82.5%' },
+  { id: 'python', label: 'Python', fullName: 'Python', left: '14.8%', top: '58%' },
+  { id: 'nodejs', label: 'Node.js', fullName: 'Node.js', left: '21.8%', top: '27.5%' },
 ]
 
 export default function EngineeringOrbit() {
@@ -62,10 +60,8 @@ export default function EngineeringOrbit() {
           <circle cx="158" cy="158" r="3.5" className="fill-accent/65" />
           <circle cx="272" cy="323" r="3.5" className="fill-accent/65" />
 
-          {/* Single decorative dot traveling smoothly along the inner orbital path */}
-          <g className="orbit-dot-travel">
-            <circle cx="332" cy="230" r="4.2" className="fill-accent" />
-          </g>
+          {/* Static accent dot on the inner orbital path */}
+          <circle cx="332" cy="230" r="4.2" className="fill-accent" />
 
           {/* Subtle outer curved accent arcs */}
           <path
@@ -145,7 +141,7 @@ export default function EngineeringOrbit() {
 
       {/* Editorial caption */}
       <figcaption className="mt-2 max-w-[260px] border-l-2 border-accent pl-3.5 text-left font-newsreader text-[17px] leading-[1.5] text-accent/90 italic sm:mt-3 lg:mr-6">
-        A focused stack for building scalable and reliable systems.
+        A toolkit for building software from interface to infrastructure.
       </figcaption>
     </figure>
   )

@@ -15,13 +15,17 @@ export interface Project {
   tags: string
   category: string
   collection: 'independent' | 'collaborative' | 'unlisted'
+  status?: string
   context?: string
   contribution?: string
+  engineeringHighlight?: string
   highlights?: readonly { title: string; description: string }[]
   note?: string
   image?: { src: string; alt: string; caption: string; width: number; height: number }
   github: string
   demo: string
+  demoLabel?: string
+  release?: string
   credits?: string
   // Retained metadata from the original project records.
   address?: string

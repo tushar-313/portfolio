@@ -4,6 +4,7 @@ interface RevealProps {
   children: ReactNode
   className?: string
   delay?: number
+  as?: 'div' | 'li'
 }
 
 /**
@@ -11,8 +12,8 @@ interface RevealProps {
  * Falls back to immediately visible when IntersectionObserver is unavailable
  * or when the user prefers reduced motion.
  */
-export default function Reveal({ children, className = '', delay = 0 }: RevealProps) {
-  const ref = useRef<HTMLDivElement>(null)
+export default function Reveal({ children, className = '', delay = 0, as = 'div' }: RevealProps) {
+  const ref = useRef<HTMLElement | null>(null)
   const [visible, setVisible] = useState(() => {
     if (typeof window === 'undefined') return true
     if (typeof IntersectionObserver === 'undefined') return true
@@ -42,9 +43,20 @@ export default function Reveal({ children, className = '', delay = 0 }: RevealPr
   }, [visible])
 
   const style: CSSProperties | undefined = delay ? ({ '--reveal-delay': `${delay}ms` } as CSSProperties) : undefined
+  const setRef = (node: HTMLElement | null) => {
+    ref.current = node
+  }
+
+  if (as === 'li') {
+    return (
+      <li ref={setRef} data-visible={visible ? 'true' : 'false'} style={style} className={`reveal ${className}`}>
+        {children}
+      </li>
+    )
+  }
 
   return (
-    <div ref={ref} data-visible={visible ? 'true' : 'false'} style={style} className={`reveal ${className}`}>
+    <div ref={setRef} data-visible={visible ? 'true' : 'false'} style={style} className={`reveal ${className}`}>
       {children}
     </div>
   )

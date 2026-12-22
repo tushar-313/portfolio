@@ -31,13 +31,23 @@ export default function HeroSection() {
           <PendingLink
             href={profile.resume}
             label="View résumé"
-            className="group inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-ink px-[18px] py-3.5 font-manrope text-sm leading-[18px] font-semibold text-white transition-[background-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-accent focus-visible:-translate-y-0.5 focus-visible:bg-accent focus-visible:outline-accent active:translate-y-0 active:scale-[0.985]"
+            className="group inline-flex min-h-[46px] items-center gap-2.5 rounded-sm bg-ink px-[18px] py-3.5 font-manrope text-sm leading-[18px] font-semibold text-white transition-colors duration-[180ms] ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-accent focus-visible:bg-accent focus-visible:outline-accent"
           >
             View résumé
-            <span className="inline-flex transition-transform duration-200 ease-out group-hover:translate-x-[3px] group-focus-visible:translate-x-[3px]">
+            <span className="inline-flex transition-transform duration-[180ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-[3px] group-hover:-translate-y-[3px] group-focus-visible:translate-x-[3px] group-focus-visible:-translate-y-[3px]">
               <Art name="resumeArrow" />
             </span>
           </PendingLink>
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View my GitHub profile"
+            title="GitHub"
+            className="inline-flex size-11 items-center justify-center rounded-sm text-muted transition-[color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:text-accent focus-visible:-translate-y-0.5 focus-visible:text-accent"
+          >
+            <SocialIcon name="github" />
+          </a>
           <a
             href={profile.linkedin}
             target="_blank"
