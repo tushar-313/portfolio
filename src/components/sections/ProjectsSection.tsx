@@ -18,7 +18,7 @@ export default function ProjectsSection() {
       </Reveal>
       <section aria-labelledby="independent-title">
         <div className="mb-6 grid gap-2">
-          <h3 id="independent-title" className="font-manrope text-xl leading-7 font-semibold tracking-[-0.02em]">Independently Built</h3>
+          <h3 id="independent-title" className="font-manrope text-xl leading-7 font-semibold tracking-[-0.02em]">Selected Work</h3>
         </div>
         <ol className="m-0 grid list-none gap-5 p-0 md:grid-cols-2 xl:gap-6">
           {independentProjects.map((project, index) => (
@@ -28,7 +28,7 @@ export default function ProjectsSection() {
       </section>
       <section aria-labelledby="collaborative-title" className="grid gap-7">
         <div className="grid gap-2">
-          <h3 id="collaborative-title" className="font-manrope text-xl leading-7 font-semibold tracking-[-0.02em]">Collaborative &amp; Hackathon Work</h3>
+          <h3 id="collaborative-title" className="font-manrope text-xl leading-7 font-semibold tracking-[-0.02em]">Collaborative Work</h3>
         </div>
         <ul className="m-0 grid list-none gap-5 p-0 md:auto-rows-fr md:grid-cols-2 lg:grid-cols-3 xl:gap-6">
           {collaborativeProjects.map((project, index) => <ProjectCard key={project.name} project={project} delay={index * 60} />)}
