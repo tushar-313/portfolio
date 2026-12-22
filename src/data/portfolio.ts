@@ -92,7 +92,7 @@ export const projects: readonly Project[] = [
     demo: 'https://lms-4-0-one.vercel.app/',
   },
   {
-    name: 'FleetTrack — Team Flux',
+    name: 'FleetTrack',
     collection: 'collaborative',
     category: 'TEAM HACKATHON · HACKSAGON',
     description: 'Fleet and logistics prototype with tenant-scoped records and Socket.IO updates for simulated vehicle movement.',
